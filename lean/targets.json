@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-012655-B642-DirectedRamseyThresholdsForSingletonsAndArcs",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "9ca5b25e12e6cf3e571b18839d01ef0ce468a2f11acac20fa3fb7af49757bea5",
+      "source": {
+        "revision": "29d675564585d733831e4587b4a52c5e0caa0771",
+        "path": "README.md",
+        "sha256": "3910c6522e4050d831647ebcde5b94456f6dceb6fb38542c7fe0744bc3a94120",
+        "authors": [
+          "Paul Erdős",
+          "Richard Rado"
+        ],
+        "locator": "Erdős and Rado (1967), p. 624, paragraph after Theorem 1, and p. 626, Section 5 opening.",
+        "prior_credit": "Paul Erdős and Richard Rado stated the singleton identities after Theorem 1 and gave the single-arc identity at the start of the proof of Theorem 2."
+      },
+      "reading": {
+        "en": {
+          "statement": "For all positive integers $n$ and $m$, the exact thresholds are $k(1,m)=1$, $k(n,1)=1$, and $k(n,2)=n$.",
+          "title": "Exact directed Ramsey thresholds for single vertices and single arcs",
+          "value": "These identities fix the boundary values for the directed Ramsey threshold and require an obstruction at every smaller order."
+        },
+        "zh": {
+          "statement": "对任意正整数 $n$ 和 $m$，精确阈值为 $k(1,m)=1$、$k(n,1)=1$ 和 $k(n,2)=n$。",
+          "title": "单顶点和单弧情形的精确有向 Ramsey 阈值",
+          "value": "这些等式固定了有向 Ramsey 阈值的边界情形，并要求每个更小阶数都有反例。"
+        }
+      }
+    }
+  }
 }
